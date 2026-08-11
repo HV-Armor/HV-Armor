@@ -232,15 +232,15 @@ HTML • CSS • JavaScript • React
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/snake-dark.svg"
+      srcset="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/github-snake-dark.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/snake.svg"
+      srcset="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/github-snake.svg"
     />
     <img
+      src="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/github-snake.svg"
       alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/snake.svg"
     />
   </picture>
 </p>
