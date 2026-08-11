@@ -161,7 +161,7 @@ Python • AI/ML • APIs
 
 ### 🧩 DSA Practice
 
-Consistently working on algorithmic problem solving and improving my approach to writing efficient solutions.
+Working on algorithmic problem solving and improving my approach to writing efficient solutions.
 
 **Focus:**
 C++ • Algorithms • Complexity
@@ -188,14 +188,16 @@ HTML • CSS • JavaScript • React
 <p align="center">
   <img
     height="170"
-    src="https://raw.githubusercontent.com/HV-Armor/HV-Armor/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false"
+    src="https://github-readme-stats.vercel.app/api?username=HV-Armor&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"
     alt="GitHub Stats"
   />
-  <img
-    height="170"
-    src="https://raw.githubusercontent.com/HV-Armor/HV-Armor/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false"
-    alt="Top Languages"
-  />
+
+<img
+ height="170"
+ src="https://github-readme-stats.vercel.app/api/top-langs/?username=HV-Armor&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"
+ alt="Top Languages"
+/>
+
 </p>
 
 ---
@@ -204,7 +206,7 @@ HTML • CSS • JavaScript • React
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=HV-Armor&theme=tokyonight&hide_border=true&background=0D1117&stroke=7C3AED&ring=7C3AED&fire=7C3AED&currStreakLabel=FFFFFF&sideNums=FFFFFF&currStreakNum=FFFFFF&dates=8B949E"
+    src="https://streak-stats.demolab.com?user=HV-Armor&theme=tokyonight&hide_border=true"
     height="180"
     alt="GitHub Streak"
   />
@@ -216,7 +218,7 @@ HTML • CSS • JavaScript • React
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=HV-Armor&bg_color=0D1117&color=FFFFFF&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=HV-Armor&bg_color=0D1117&color=FFFFFF&line=7C3AED&point=FFFFFF&area=true&hide_border=true"
     width="95%"
     alt="Contribution Graph"
   />
@@ -227,10 +229,20 @@ HTML • CSS • JavaScript • React
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/HV-Armor/HV-Armor/snake-output/snake.svg"
-    alt="GitHub Contribution Snake"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/HV-Armor/HV-Armor/output/snake.svg"
+    />
+  </picture>
 </p>
 
 ---
